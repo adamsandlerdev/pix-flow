@@ -3,3 +3,4 @@
 - feat: implement JWT auth with argon2 password hashing
 - feat: add project CRUD API with organization-scoped tenant isolation
 - feat: implement presigned PUT URL flow for direct browser-to-S3 uploads
+- feat: build login and register pages in React
