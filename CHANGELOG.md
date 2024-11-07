@@ -4,3 +4,4 @@
 - feat: add project CRUD API with organization-scoped tenant isolation
 - feat: implement presigned PUT URL flow for direct browser-to-S3 uploads
 - feat: build login and register pages in React
+- feat: add project list page with thumbnail display
