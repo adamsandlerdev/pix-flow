@@ -5,3 +5,4 @@
 - feat: implement presigned PUT URL flow for direct browser-to-S3 uploads
 - feat: build login and register pages in React
 - feat: add project list page with thumbnail display
+- feat: set up MinIO storage service with S3-compatible adapter
