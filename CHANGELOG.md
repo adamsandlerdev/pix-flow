@@ -6,3 +6,4 @@
 - feat: build login and register pages in React
 - feat: add project list page with thumbnail display
 - feat: set up MinIO storage service with S3-compatible adapter
+- feat: scaffold editor page with canvas and control panel
