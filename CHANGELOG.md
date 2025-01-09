@@ -8,3 +8,4 @@
 - feat: set up MinIO storage service with S3-compatible adapter
 - feat: scaffold editor page with canvas and control panel
 - feat: implement crop, resize, and rotate edit operations
+- feat: add brightness, contrast, and saturation sliders
