@@ -9,3 +9,4 @@
 - feat: scaffold editor page with canvas and control panel
 - feat: implement crop, resize, and rotate edit operations
 - feat: add brightness, contrast, and saturation sliders
+- feat: implement non-destructive JSON edit config storage
