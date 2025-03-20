@@ -10,3 +10,4 @@
 - feat: implement crop, resize, and rotate edit operations
 - feat: add brightness, contrast, and saturation sliders
 - feat: implement non-destructive JSON edit config storage
+- feat: apply edit config as CSS filters for live canvas preview
