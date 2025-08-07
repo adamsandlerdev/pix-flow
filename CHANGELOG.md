@@ -12,3 +12,4 @@
 - feat: implement non-destructive JSON edit config storage
 - feat: apply edit config as CSS filters for live canvas preview
 - feat: implement version save and list API with author timestamps
+- feat: add version restore flow that creates a new version from old config
