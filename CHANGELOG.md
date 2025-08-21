@@ -13,3 +13,4 @@
 - feat: apply edit config as CSS filters for live canvas preview
 - feat: implement version save and list API with author timestamps
 - feat: add version restore flow that creates a new version from old config
+- feat: set up BullMQ queue and Redis for background job processing
