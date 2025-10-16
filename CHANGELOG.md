@@ -17,3 +17,4 @@
 - feat: implement Sharp-based image processing worker for exports
 - feat: add export job creation API and status polling endpoint
 - feat: build export panel UI with QUEUED, PROCESSING, COMPLETED states
+- feat: generate image thumbnail automatically after upload confirmation
