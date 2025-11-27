@@ -20,3 +20,4 @@
 - feat: generate image thumbnail automatically after upload confirmation
 - fix: cross-tenant version access now correctly returns 403
 - feat: add grayscale toggle to editor controls
+- refactor: extract S3 operations into dedicated StorageService
