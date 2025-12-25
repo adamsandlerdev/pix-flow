@@ -22,3 +22,4 @@
 - feat: add grayscale toggle to editor controls
 - refactor: extract S3 operations into dedicated StorageService
 - fix: presigned upload URL includes correct MIME type header
+- feat: add undo and redo stack to editor session state
