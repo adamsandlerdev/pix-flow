@@ -24,3 +24,4 @@
 - fix: presigned upload URL includes correct MIME type header
 - feat: add undo and redo stack to editor session state
 - docs: add API reference and full architecture documentation
+- chore: add Docker Compose setup for zero-config local development
