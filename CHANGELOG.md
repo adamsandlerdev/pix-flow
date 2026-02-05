@@ -25,3 +25,4 @@
 - feat: add undo and redo stack to editor session state
 - docs: add API reference and full architecture documentation
 - chore: add Docker Compose setup for zero-config local development
+- fix: export worker retries on transient Sharp processing errors
