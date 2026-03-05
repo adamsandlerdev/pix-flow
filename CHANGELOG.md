@@ -27,3 +27,4 @@
 - chore: add Docker Compose setup for zero-config local development
 - fix: export worker retries on transient Sharp processing errors
 - feat: add optional label input when saving a version snapshot
+- perf: deduplicate export jobs for configs already in progress
