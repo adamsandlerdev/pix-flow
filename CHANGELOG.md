@@ -28,3 +28,4 @@
 - fix: export worker retries on transient Sharp processing errors
 - feat: add optional label input when saving a version snapshot
 - perf: deduplicate export jobs for configs already in progress
+- fix: restore operation blocked from cross-project version configs
