@@ -30,3 +30,4 @@
 - perf: deduplicate export jobs for configs already in progress
 - fix: restore operation blocked from cross-project version configs
 - feat: add project rename and soft-delete support
+- chore: add unit tests for upload validation and tenant authorization guards
