@@ -42,3 +42,4 @@
 - fix: saturation slider upper range corrected from 2x to 3x
 - docs: add test coverage summary and e2e scenario list to README
 - chore: update NestJS and Prisma to latest stable versions
+- fix: add explicit organizationId guard to all version endpoints
