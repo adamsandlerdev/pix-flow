@@ -43,3 +43,4 @@
 - docs: add test coverage summary and e2e scenario list to README
 - chore: update NestJS and Prisma to latest stable versions
 - fix: add explicit organizationId guard to all version endpoints
+- test: add 3 new e2e scenarios for cross-tenant access attempts
