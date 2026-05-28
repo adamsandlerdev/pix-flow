@@ -33,3 +33,4 @@
 - chore: add unit tests for upload validation and tenant authorization guards
 - feat: add presigned GET URL endpoint for completed export downloads
 - fix: worker process exits cleanly on SIGTERM signal
+- feat: add paginated project list with keyword search
