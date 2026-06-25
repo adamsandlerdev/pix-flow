@@ -35,3 +35,4 @@
 - fix: worker process exits cleanly on SIGTERM signal
 - feat: add paginated project list with keyword search
 - perf: add index on organizationId for all tenant-scoped table queries
+- feat: add e2e tests for register, login, create project, save version flow
