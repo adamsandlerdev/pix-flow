@@ -37,3 +37,4 @@
 - perf: add index on organizationId for all tenant-scoped table queries
 - feat: add e2e tests for register, login, create project, save version flow
 - fix: worker no longer starts HTTP server to avoid port binding conflict
+- refactor: move BullMQ queue names to shared queues.ts constants
