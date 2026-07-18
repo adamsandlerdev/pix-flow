@@ -38,3 +38,4 @@
 - feat: add e2e tests for register, login, create project, save version flow
 - fix: worker no longer starts HTTP server to avoid port binding conflict
 - chore: cut develop branch for v2.0 milestone
+- feat: add filter presets (warm, cool, cinematic) on develop
