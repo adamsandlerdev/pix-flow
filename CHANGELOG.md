@@ -41,3 +41,4 @@
 - feat: add filter presets (warm, cool, cinematic) on develop
 - feat: add before/after comparison slider to editor
 - fix: comparison slider position persists when changing edits
+- feat: add priority queue tier for premium export jobs
