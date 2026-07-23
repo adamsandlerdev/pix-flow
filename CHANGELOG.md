@@ -38,3 +38,4 @@
 - feat: add e2e tests for register, login, create project, save version flow
 - fix: worker no longer starts HTTP server to avoid port binding conflict
 - refactor: move BullMQ queue names to shared queues.ts constants
+- feat: add 10 MB file size limit with server-side MIME-type validation
