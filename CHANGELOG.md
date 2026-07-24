@@ -42,3 +42,4 @@
 - feat: add before/after comparison slider to editor
 - fix: comparison slider position persists when changing edits
 - feat: add priority queue tier for premium export jobs
+- feat: add job progress percentage streaming to export panel
