@@ -43,3 +43,4 @@
 - fix: comparison slider position persists when changing edits
 - feat: add priority queue tier for premium export jobs
 - feat: add job progress percentage streaming to export panel
+- fix: stale job entries cleaned up after 24-hour TTL
