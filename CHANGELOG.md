@@ -40,3 +40,4 @@
 - chore: cut develop branch for v2.0 milestone
 - feat: add filter presets (warm, cool, cinematic) on develop
 - feat: add before/after comparison slider to editor
+- fix: comparison slider position persists when changing edits
