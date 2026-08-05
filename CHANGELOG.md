@@ -42,3 +42,4 @@
 - feat: add before/after comparison slider to editor
 - fix: comparison slider position persists when changing edits
 - chore: sync latest main commits into develop
+- feat: add visual diff between two selected version configs
