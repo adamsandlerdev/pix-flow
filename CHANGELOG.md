@@ -41,3 +41,4 @@
 - feat: add 10 MB file size limit with server-side MIME-type validation
 - fix: saturation slider upper range corrected from 2x to 3x
 - docs: add test coverage summary and e2e scenario list to README
+- chore: update NestJS and Prisma to latest stable versions
