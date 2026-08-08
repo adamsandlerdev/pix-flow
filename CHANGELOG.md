@@ -43,3 +43,4 @@
 - fix: comparison slider position persists when changing edits
 - chore: sync latest main commits into develop
 - feat: add visual diff between two selected version configs
+- feat: add version tags and colour labels for quick identification
