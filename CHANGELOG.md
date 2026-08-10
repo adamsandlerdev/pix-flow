@@ -41,3 +41,4 @@
 - feat: add filter presets (warm, cool, cinematic) on develop
 - feat: add before/after comparison slider to editor
 - fix: comparison slider position persists when changing edits
+- chore: sync latest main commits into develop
