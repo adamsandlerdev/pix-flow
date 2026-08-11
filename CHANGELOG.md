@@ -43,3 +43,4 @@
 - docs: add test coverage summary and e2e scenario list to README
 - chore: update NestJS and Prisma to latest stable versions
 - feat: add export history list panel to the editor sidebar
+- fix: export status polling now stops automatically on COMPLETED or FAILED
