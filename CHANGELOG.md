@@ -44,3 +44,4 @@
 - chore: update NestJS and Prisma to latest stable versions
 - feat: add export history list panel to the editor sidebar
 - fix: export status polling now stops automatically on COMPLETED or FAILED
+- feat: add Zustand auth store with JWT persistence across sessions
