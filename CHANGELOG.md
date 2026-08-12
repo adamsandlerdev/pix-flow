@@ -44,3 +44,4 @@
 - chore: sync latest main commits into develop
 - feat: add visual diff between two selected version configs
 - feat: add version tags and colour labels for quick identification
+- fix: version list updates instantly after save without full page reload
